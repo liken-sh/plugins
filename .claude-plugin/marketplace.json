@@ -117,6 +117,15 @@
       "description": "Install firmware-operator, upload firmware to a USB device each time it appears, find firmware updates, and approve one."
     },
     {
+      "name": "mqtt",
+      "source": {
+        "source": "git-subdir",
+        "url": "liken-sh/liken",
+        "path": "mqtt-operator"
+      },
+      "description": "Install mqtt-operator, declare an MQTT broker or name one outside the cluster, connect a client with a certificate from Kubernetes, and troubleshoot."
+    },
+    {
       "name": "git-csi",
       "source": {
         "source": "git-subdir",
