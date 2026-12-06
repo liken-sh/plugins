@@ -21,7 +21,7 @@
       "name": "liken",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "liken"
       },
       "description": "Install, grow, upgrade, roll back, and troubleshoot a liken cluster, and give a workload a device."
@@ -30,7 +30,7 @@
       "name": "media",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "media-operator"
       },
       "description": "Install media-operator, map a controller, and hand a Player's idle screen to another operator."
@@ -39,7 +39,7 @@
       "name": "display",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "display-operator"
       },
       "description": "Install display-operator, put a window on a screen, and lay out regions on one monitor."
@@ -48,7 +48,7 @@
       "name": "audio",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "audio-operator"
       },
       "description": "Install audio-operator, play sound to an output, pair sound with its screen, and set resting levels."
@@ -57,7 +57,7 @@
       "name": "bluetooth",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "bluetooth-operator"
       },
       "description": "Install bluetooth-operator and pair a controller for a pod."
@@ -66,7 +66,7 @@
       "name": "library",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "library-operator"
       },
       "description": "Install library-operator, declare libraries, scan, enrich, connect Jellyfin and the *arr webhooks, and put the browser on a screen."
@@ -75,7 +75,7 @@
       "name": "people",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "people-operator"
       },
       "description": "Install the Person resource definition."
@@ -84,7 +84,7 @@
       "name": "equipment",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "equipment-operator"
       },
       "description": "Install equipment-operator and declare a Receiver under a Player."
@@ -93,7 +93,7 @@
       "name": "observatory",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "observatory-operator"
       },
       "description": "Install observatory-operator, describe astronomy equipment, connect it, reserve a telescope, and guide with PHD2."
@@ -102,7 +102,7 @@
       "name": "astrophotography",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "astrophotography-operator"
       },
       "description": "Install astrophotography-operator, declare targets, set up a plate solver, and image a target into your archive."
@@ -111,7 +111,7 @@
       "name": "firmware",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "firmware-operator"
       },
       "description": "Install firmware-operator, upload firmware to a USB device each time it appears, find firmware updates, and approve one."
@@ -120,7 +120,7 @@
       "name": "mqtt",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "mqtt-operator"
       },
       "description": "Install mqtt-operator, declare an MQTT broker or name one outside the cluster, connect a client with a certificate from Kubernetes, and troubleshoot."
@@ -129,7 +129,7 @@
       "name": "git-csi",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "git-csi-driver"
       },
       "description": "Install git-csi-driver and mount git repositories as read-only or writeable volumes."
@@ -138,7 +138,7 @@
       "name": "per-node",
       "source": {
         "source": "git-subdir",
-        "url": "liken-sh/liken",
+        "url": "https://github.com/liken-sh/liken",
         "path": "per-node-csi-driver"
       },
       "description": "Install per-node-csi-driver for replicated stores and named caches."
