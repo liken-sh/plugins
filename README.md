@@ -1,10 +1,11 @@
 # liken plugins
 
-This repository is the catalog of liken's Agent Skills for Claude
-Code and Codex. Each component of the [liken](https://github.com/liken-sh/liken)
-repository emits its how-to guides as skills, in a `skills/` directory
-in the component's own directory. This catalog lists those components
-so one command installs them.
+Install guides from the [`liken` manuals](https://liken.sh/) as
+Agent Skills for Claude Code or Codex. Each plugin includes the
+guides for one component. Claude Code can also install the whole
+catalog at once. For Codex, follow the [Codex instructions](#codex).
+
+## Claude Code
 
 Add the catalog, then install everything:
 
@@ -45,23 +46,22 @@ above, and Claude Code installs its dependencies with it.
 
 ## Where the skills come from
 
-A skill is a guide in the component's manual on
-[liken.sh](https://liken.sh/), emitted a second way. The guide's front
-matter carries a `description` that says what the guide does and when
-to use it, and the generator in
-[`brand/skills/`](https://github.com/liken-sh/liken/tree/main/brand/skills)
-writes the rest of the skill from the guide's body. The guide stays
-the one source, and CI fails when a component's `skills/` directory is
-stale. The design is `brand/plans/01-guides-as-skills.md` in the liken
-repository.
+To change a skill, edit the guide in the component's manual. Write
+what the skill does and when to use it in the guide's `description`.
+The [generator](https://github.com/liken-sh/liken/tree/main/brand/skills)
+uses that description and the body of the guide to build the skill.
+CI checks that the generated files in `skills/` match the guides.
+
+See [Guides as skills](https://github.com/liken-sh/liken/blob/main/brand/plans/completed/01-guides-as-skills.md)
+for the design.
 
 ## Versions
 
-Every entry follows the liken repository's `main`. Each entry is a
-`git-subdir` source, so an install or an update downloads only the
-component's directory, with the guides currently on that branch. The
-catalog has no pinned set that was tested together. A pinned catalog
-would need a commit here for every release of liken.
+Installing or updating a plugin downloads the component's directory
+from the `main` branch of [`liken`](https://github.com/liken-sh/liken).
+Each entry uses a `git-subdir` source. The catalog doesn't pin a set of
+versions tested together. Doing so would require a change here for
+every release of `liken`.
 
 ## Codex
 

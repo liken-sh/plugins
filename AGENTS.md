@@ -1,11 +1,10 @@
 # Working on plugins
 
-This repository is the Claude Code and Codex plugin catalog for the Agent Skills
-that each component of the `liken` repository emits.
-`.claude-plugin/marketplace.json` lists one plugin for each component,
-as a `git-subdir` source on liken-sh/liken with the component's
-directory as its `path`, and `everything` depends on all of them.
-`README.md` explains the catalog.
+Each plugin in `.claude-plugin/marketplace.json` points to a
+component of `liken-sh/liken`. Use a `git-subdir` source and set
+`path` to the component's directory. The `everything` plugin depends
+on all the component plugins. The [README](README.md) explains how
+Claude Code and Codex install them.
 
 When a component adds or removes its `skills/` directory, update the
 catalog, the `everything` plugin, and the table in `README.md` in one
