@@ -126,6 +126,24 @@
       "description": "Install mqtt-operator, declare an MQTT broker or name one outside the cluster, connect a client with a certificate from Kubernetes, and troubleshoot."
     },
     {
+      "name": "studio",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/liken-sh/liken",
+        "path": "studio-operator"
+      },
+      "description": "Install studio-operator, connect a digital mixer, and describe which instrument is on each channel of an audio interface."
+    },
+    {
+      "name": "recording",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/liken-sh/liken",
+        "path": "recording-operator"
+      },
+      "description": "Install recording-operator, record a session to one WAV file for each instrument, find and mark the files, and troubleshoot."
+    },
+    {
       "name": "git-csi",
       "source": {
         "source": "git-subdir",

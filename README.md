@@ -38,6 +38,8 @@ plugin names are:
 | `astrophotography` | [`astrophotography-operator/`](https://github.com/liken-sh/liken/tree/main/astrophotography-operator) |
 | `firmware` | [`firmware-operator/`](https://github.com/liken-sh/liken/tree/main/firmware-operator) |
 | `mqtt` | [`mqtt-operator/`](https://github.com/liken-sh/liken/tree/main/mqtt-operator) |
+| `studio` | [`studio-operator/`](https://github.com/liken-sh/liken/tree/main/studio-operator) |
+| `recording` | [`recording-operator/`](https://github.com/liken-sh/liken/tree/main/recording-operator) |
 | `git-csi` | [`git-csi-driver/`](https://github.com/liken-sh/liken/tree/main/git-csi-driver) |
 | `per-node` | [`per-node-csi-driver/`](https://github.com/liken-sh/liken/tree/main/per-node-csi-driver) |
 
