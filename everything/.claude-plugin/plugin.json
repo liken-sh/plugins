@@ -16,6 +16,7 @@
     "mqtt",
     "studio",
     "recording",
+    "midi",
     "git-csi",
     "per-node"
   ],
