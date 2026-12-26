@@ -18,7 +18,8 @@
     "recording",
     "midi",
     "git-csi",
-    "per-node"
+    "per-node",
+    "sqlite"
   ],
   "author": {
     "name": "liken",

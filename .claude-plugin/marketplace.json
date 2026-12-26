@@ -169,6 +169,15 @@
         "path": "per-node-csi-driver"
       },
       "description": "Install per-node-csi-driver for replicated stores and named caches."
+    },
+    {
+      "name": "sqlite",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/liken-sh/liken",
+        "path": "sqlite-operator"
+      },
+      "description": "Install sqlite-operator, declare a SQLite database that is replicated between the nodes, mount it in a pod, change its schema, follow its changes, back it up, and troubleshoot."
     }
   ]
 }

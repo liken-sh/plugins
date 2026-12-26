@@ -43,6 +43,7 @@ plugin names are:
 | `midi` | [`midi-operator/`](https://github.com/liken-sh/liken/tree/main/midi-operator) |
 | `git-csi` | [`git-csi-driver/`](https://github.com/liken-sh/liken/tree/main/git-csi-driver) |
 | `per-node` | [`per-node-csi-driver/`](https://github.com/liken-sh/liken/tree/main/per-node-csi-driver) |
+| `sqlite` | [`sqlite-operator/`](https://github.com/liken-sh/liken/tree/main/sqlite-operator) |
 
 `everything` contains no skills of its own. It depends on every plugin
 above, and Claude Code installs its dependencies with it.
